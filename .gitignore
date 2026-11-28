@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+outputs/*
+!outputs/.gitkeep
+
+data/processed_features.csv
+data/*.csv
+!data/sample_features.csv
+
+.DS_Store
+Thumbs.db

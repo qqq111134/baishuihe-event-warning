@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript and this repository release."
+title: "Baishuihe event-level landslide early warning"
+abstract: "Code for an event-level, rolling-origin comparison of statistical, machine-learning and deep-learning models for reservoir landslide early warning under zero-inflated monitoring data."
+authors:
+  - family-names: "Qu"
+    given-names: "Siyuan"
+  - family-names: "Xie"
+    given-names: "Kai"
+  - family-names: "Li"
+    given-names: "Nianfeng"
+  - family-names: "Xiong"
+    given-names: "Wanqing"
+version: "1.0.0"
+date-released: "2026-11-27"
+repository-code: "https://github.com/your-username/baishuihe-event-warning"
+license: "MIT"
